@@ -10,17 +10,16 @@ function Hero() {
             </p>
 
             <h2 className="text-5xl md:text-7xl font-bold mb-4">
-              Prénom <span className="text-cyan-400">Nom</span>
+              Alexandre <span className="text-cyan-400">Coussediere</span>
             </h2>
 
             <h3 className="text-2xl text-slate-300 mb-6">
-              Développeur Web & Designer
+              Lycéen à hoche
             </h3>
 
             <p className="text-slate-400 leading-relaxed mb-8">
-              Je crée des expériences web modernes,
-              intuitives et performantes. Passionné par
-              le développement et le design.
+              Je crée des projets web modernes,
+              et des projets de tout genre pour m'améliorer.
             </p>
 
             <div className="flex flex-wrap justify-center md:justify-start gap-4">
@@ -43,7 +42,7 @@ function Hero() {
           <div className="relative">
             <div className="absolute inset-0 bg-cyan-400 blur-3xl opacity-20 rounded-full"></div>
             <img
-              src="https://placehold.co/400x400"
+              src="src/assets/image.png"
               alt="Photo de profil"
               className="relative w-64 h-64 md:w-96 md:h-96 object-cover rounded-full border-4 border-cyan-400 shadow-xl"
             />

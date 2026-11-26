@@ -2,7 +2,7 @@ function Navbar() {
   return (
     <nav className="flex items-center justify-between px-8 md:px-20 py-6 bg-slate-900/80">
           <h1 className="text-2xl font-bold text-cyan-400">
-            MonPortfolio.
+            Mon Portfolio
           </h1>
 
           <ul className="hidden md:flex gap-8 text-slate-300">
