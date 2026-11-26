@@ -8,7 +8,7 @@ import Skills from '../components/Skills';
 
 function Home() {
   return (
-    <div className="min-h-screen bg-slate-950 text-white">
+    <div className="bg-gradient-to-br from-purple-600 to-black">
       <Navbar />
       <Hero />
       <About />
