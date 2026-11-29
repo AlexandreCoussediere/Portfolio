@@ -4,7 +4,7 @@ function About() {
       id="about"
       className="bg-slate-900 px-8 md:px-20 py-24 text-center"
     >
-      <h2 className="text-4xl font-bold mb-8">
+      <h2 className="text-4xl font-bold mb-8 text-indigo-900">
         À propos <span className="text-cyan-400">de moi</span>
       </h2>
 

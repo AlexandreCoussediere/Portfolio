@@ -53,7 +53,7 @@ function Projects() {
       id="projects"
       className="bg-slate-900 px-8 md:px-20 py-24"
     >
-      <h2 className="text-4xl font-bold text-center mb-14">
+      <h2 className="text-4xl font-bold text-center mb-14 text-indigo-900">
         Mes <span className="text-cyan-400">projets</span>
       </h2>
 

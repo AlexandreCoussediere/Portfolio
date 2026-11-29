@@ -1,7 +1,7 @@
 function Contact() {
     return(
         <section id="contact" className="px-8 md:px-20 py-24">
-          <h2 className="text-4xl font-bold text-center mb-6">
+          <h2 className="text-4xl font-bold text-center mb-6 text-indigo-900">
             Me <span className="text-cyan-400">contacter</span>
           </h2>
 
@@ -13,19 +13,19 @@ function Contact() {
             <input
               type="text"
               placeholder="Ton nom"
-              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400"
+              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400 text-white"
             />
 
             <input
               type="email"
               placeholder="Ton email"
-              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400"
+              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400 text-white"
             />
 
             <textarea
               placeholder="Ton message"
               rows={5}
-              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400 resize-none"
+              className="bg-slate-900 border border-slate-700 rounded-lg p-4 outline-none focus:border-cyan-400 resize-none text-white"
             ></textarea>
 
             <button

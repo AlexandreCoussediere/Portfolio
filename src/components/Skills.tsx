@@ -47,7 +47,7 @@ function Skills() {
       id="skills"
       className="bg-slate-900 px-8 md:px-20 py-24"
     >
-      <h2 className="text-4xl font-bold text-center mb-4">
+      <h2 className="text-4xl font-bold text-center mb-4 text-indigo-900">
         Mes <span className="text-cyan-400">skills</span>
       </h2>
 
