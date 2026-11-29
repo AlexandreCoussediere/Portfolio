@@ -8,11 +8,14 @@ function About() {
         À propos <span className="text-cyan-400">de moi</span>
       </h2>
 
+      <p className="max-w-3xl mx-auto text-slate-400 leading-8">Élève en Seconde au lycée Hoche, je suis passionné par l'informatique et le développement.</p>
+      <p className="max-w-3xl mx-auto text-slate-400 leading-8">Je me forme en autodidacte, notamment sur <a className="text-blue-600 hover:text-blue-800 italic underline" href="https://www.codingame.com/profile/060a6f641092b7a7b869d8dc5ab4ed8c3079347">CodinGame</a>, où je développe mes compétences
+         en programmation et en algorithmique. Je réalise également des projets personnels
+         afin de mettre en pratique mes connaissances et découvrir de nouvelles technologies.</p>
       <p className="max-w-3xl mx-auto text-slate-400 leading-8">
-        Passionné par le développement web et les nouvelles
-        technologies, je conçois des sites modernes et
-        adaptés aux besoins des utilisateurs. J'aime apprendre,
-        créer et relever de nouveaux défis.
+        J'ai notamment participé au <b>Hacktonlycée 2026</b>, où j'ai terminé <b>185ᵉ sur 744 
+        participants avec 754 points</b>. Cette expérience m'a permis de progresser en résolution 
+        de problèmes, en travail d'équipe et en développement.
       </p>
     </section>
   );

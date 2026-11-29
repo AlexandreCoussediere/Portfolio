@@ -10,16 +10,16 @@ function Hero() {
             </p>
 
             <h2 className="text-5xl md:text-7xl font-bold mb-4">
-              Alexandre <span className="text-cyan-400">Coussediere</span>
+              Alexandre
             </h2>
 
             <h3 className="text-2xl text-slate-300 mb-6">
-              Lycéen à hoche
+              Lycéen à hoche, passionné par le développement informatique.
             </h3>
 
             <p className="text-slate-400 leading-relaxed mb-8">
-              Je crée des projets web modernes,
-              et des projets de tout genre pour m'améliorer.
+              Je conçois des projets web et explore différents 
+              domaines de l'informatique pour apprendre, expérimenter et progresser.
             </p>
 
             <div className="flex flex-wrap justify-center md:justify-start gap-4">
