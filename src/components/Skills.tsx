@@ -57,7 +57,6 @@ function Skills() {
 
       <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
         {skills.map((skill) => {
-          const CategoryIcon = skill.icon.type;
 
           return (
             <div
