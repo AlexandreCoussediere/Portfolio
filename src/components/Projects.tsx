@@ -12,7 +12,7 @@ import {
 function Projects() {
   const projects = [
     {
-      title: "Site vitrine",
+      title: "Visualiseur de notes Pronote",
       description: "Un site moderne réalisé avec React et Tailwind CSS.",
       technologies: [
         { name: "React", icon: SiReact, color: "#61DAFB" },
@@ -32,13 +32,13 @@ function Projects() {
         { name: "ESLint", icon: SiEslint, color: "#4B32C3" },
         { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
       ],
-      image: "src/assets/Costasis.png",
+      image: "/images/Costasis.png",
       lien: "https://costasis.vercel.app",
       github: "https://github.com/AlexandreCoussediere/Costasis",
     },
     {
-      title: "Dashboard",
-      description: "Un tableau de bord moderne et intuitif.",
+      title: "Expérience HTML/CSS",
+      description: "Un site statique avec un design travaillé et identité visuelle",
       technologies: [
         { name: "React", icon: SiReact, color: "#61DAFB" },
         { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },

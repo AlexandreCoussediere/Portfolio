@@ -42,7 +42,7 @@ function Hero() {
           <div className="relative">
             <div className="absolute inset-0 bg-cyan-400 blur-3xl opacity-20 rounded-full"></div>
             <img
-              src="src/assets/image.png"
+              src="/images/image.png"
               alt="Photo de profil"
               className="relative w-64 h-64 md:w-96 md:h-96 object-cover rounded-full border-4 border-cyan-400 shadow-xl"
             />
