@@ -7,28 +7,34 @@ import {
   SiVite,
   SiEslint,
   SiVercel,
+  SiJavascript
 } from "react-icons/si";
 
 function Projects() {
   const projects = [
     {
-      title: "Visualiseur de notes Pronote",
-      description: "Un site moderne réalisé avec React et Tailwind CSS.",
+      title: "LexiGo",
+      description: "application interactive pour enrichir son vocabulaire et améliorer son expression écrite en français.",
       technologies: [
         { name: "React", icon: SiReact, color: "#61DAFB" },
-        { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
-        { name: "Tailwind CSS", icon: SiTailwindcss, color: "#06B6D4" },
+        { name: "Vite", icon: SiVite, color: "#646CFF" },
+        { name: "CSS3", icon: SiCss, color: "#1572B6" },
+        { name: "JavaScript", icon: SiJavascript, color: "#F0DB4F" },
+        { name: "ESLint", icon: SiEslint, color: "#4B32C3" },
+        { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
       ],
-      image: "https://placehold.co/600x400",
+      image: "/images/LexiGo.png",
+      lien: "https://lexigo-fr.vercel.app",
+      github: "https://github.com/AlexandreCoussediere/LexiGo",
     },
     {
       title: "Costasis",
       description: "Application web d'apprentissage permettant de mémoriser des définitions et des cours grâce aux flashcards, à la méthode du masquage et au suivi de progression. Les données sont stockées localement.",
       technologies: [
         { name: "React", icon: SiReact, color: "#61DAFB" },
-        { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
         { name: "Vite", icon: SiVite, color: "#646CFF" },
-        { name: "CSS", icon: SiCss, color: "#1572B6" },
+        { name: "Tailwindcss", icon: SiTailwindcss, color: "#38BDF8" },
+        { name: "TypeScript", icon: SiTypescript, color: "#3178C6" },
         { name: "ESLint", icon: SiEslint, color: "#4B32C3" },
         { name: "Vercel", icon: SiVercel, color: "#FFFFFF" },
       ],
